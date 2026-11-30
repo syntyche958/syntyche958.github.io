@@ -1,61 +1,70 @@
 # Portfolio — Syntyche Djuissi
 
-Site vitrine codé à la main (HTML, CSS, JavaScript), dans le style de mon premier portfolio :
-accueil bleu nuit avec console animée, puis un parcours en 7 « zones » : Profil, Expérience, Parcours,
-Compétences, Projets, Veille, Contact. Le menu reste court (5 liens) : Profil, Compétences, Projets, Veille, Contact.
-Aucune bibliothèque externe ni CDN : le site fonctionne même hors ligne et se charge très vite.
+**Site en ligne : https://syntyche958.github.io**
+
+Portfolio de Syntyche Djuissi, étudiante en 3ᵉ année de BUT Informatique (parcours Réalisation d’applications)
+à l’IUT Nord Franche-Comté, Belfort. Je recherche un stage de 14 à 16 semaines en développement d’applications,
+du 18 janvier au 30 avril 2027.
+
+## Contenu
+
+Le site se présente comme un parcours en 7 zones :
+
+| Zone | Contenu |
+|---|---|
+| 01 · Profil | Présentation, objectif, points forts, approche |
+| 02 · Expérience | Stage de développeuse full-stack : application de gestion et de suivi des absences |
+| 03 · Parcours | Formation, du baccalauréat au BUT Informatique |
+| 04 · Compétences | Langages, web et frameworks, données, méthodes et outils |
+| 05 · Projets | 7 projets, filtrables par catégorie, avec carrousel de captures |
+| 06 · Veille | Notes de veille technologique |
+| 07 · Contact | Formulaire, e-mail, GitHub, LinkedIn et CV |
+
+## Fonctionnalités
+
+- Projets générés à partir d’un fichier de données (`js/projets-data.js`) : cartes, filtres et carrousel d’images
+  (flèches, points, glisser au doigt ou à la souris, flèches du clavier)
+- Formulaire de contact avec validation en direct, choix du sujet et compteur de caractères, relié à Formspree
+- Copie de l’adresse e-mail en un clic
+- Menu fixe qui indique la rubrique en cours, menu mobile accessible au clavier
+- Animations : console qui s’écrit toute seule, titres « décodés », cartes inclinables en 3D, frise qui se dessine
+  au défilement. Elles se désactivent si le visiteur a demandé moins d’animations dans son système.
+
+## Technologies
+
+- **HTML5** sémantique et accessible (ARIA, navigation au clavier, lien d’évitement)
+- **CSS3** : Grid, Flexbox, variables CSS, `scroll-snap`, animations, responsive mobile
+- **JavaScript** natif (ES2020) : `IntersectionObserver`, Canvas, API Clipboard, `fetch`
+- Polices Inter et JetBrains Mono hébergées en local, images au format WebP
+
+## Qualité
+
+- **Lighthouse : 100** en performance, accessibilité, bonnes pratiques et SEO, sur ordinateur et sur mobile
+- **0 erreur d’accessibilité** (axe, WCAG 2.1 AA), y compris sur mobile et avec les animations réduites
 
 ## Structure
+
 ```
-index.html                 → contenu de toutes les rubriques
-css/style.css              → tout le style (couleurs en haut du fichier, dans :root)
-js/main.js                 → menu, console animée, fond animé, apparitions, formulaire, copie de l'e-mail
-js/effets.js               → animations : barre de lecture, titres « décodés », cartes 3D, compteurs, frise
-js/projets-data.js         → ✏️ TES PROJETS : textes, captures, vidéos, liens
-js/projets.js              → cartes, filtres et carrousel (rien à modifier)
-assets/projets/<projet>/   → captures (.webp), un dossier par projet
-assets/fonts/              → polices Inter et JetBrains Mono hébergées en local
-assets/CV_Syntyche_Djuissi.pdf
+index.html              page unique du portfolio
+css/style.css           mise en forme (couleurs et thème dans :root)
+js/projets-data.js      données des projets
+js/projets.js           cartes, filtres et carrousel
+js/main.js              menu, console animée, formulaire, copie de l’e-mail
+js/effets.js            animations au défilement et au survol
+assets/                 polices, captures des projets, CV, icône
 ```
 
-## Ajouter ou modifier un projet
-Tout se passe dans **`js/projets-data.js`**.
+## Lancer le site en local
 
-- **Images** : mets le fichier dans `assets/projets/<id-du-projet>/`, puis ajoute-le dans `images` :
-  `{ src: "assets/projets/mealapp/2.webp", alt: "Ce qu'on voit sur la capture" }`
-- **Vidéo** : `{ video: "assets/projets/unity/demo.mp4", poster: "assets/projets/unity/apercu.webp", alt: "…" }`
-- Dès qu'un projet a 2 images ou plus, les flèches ‹ › et les points apparaissent.
-  On peut aussi glisser au doigt (mobile), à la souris, ou utiliser les flèches du clavier.
-- Un champ vide (`""`) n'est pas affiché. Un lien qui contient `TODO` n'est pas affiché.
-- `vedette: true` = grande carte sur toute la largeur (2 projets maximum).
+Ouvrir `index.html` dans un navigateur suffit. Pour reproduire les conditions d’un vrai serveur :
 
-Conseils pour les médias : captures en .webp (https://squoosh.app, qualité 80),
-vidéos en .mp4 de moins de 5 Mo (HandBrake, préréglage « Fast 720p30 »).
+```bash
+python -m http.server 8000
+# puis ouvrir http://localhost:8000
+```
 
-## Modifier l'atelier de développement
-Les 4 cartes (Langages, Web & frameworks, Données, Méthodes & outils) sont dans `index.html`, zone 04 « Compétences ».
-Pour ajouter une technologie, ajoute une ligne `<li>…</li>` dans la liste de la carte.
+## Contact
 
-## Animations
-Barre de progression en haut, mots du titre qui apparaissent un à un, titres de zone qui se
-« décodent » comme dans un terminal, cartes qui s'inclinent en 3D sous la souris,
-boutons magnétiques, frise du parcours qui se dessine au défilement, filigranes en profondeur.
-Toutes se désactivent automatiquement si le visiteur a demandé à réduire les animations dans son système.
-
-## Avant le rendu (1/12, 23h59)
-- [x] LinkedIn et formulaire Formspree reliés
-- [ ] **Mettre le site en ligne** (voir « Mise en ligne » plus bas) et déposer le lien sur Moodle
-- [ ] **Tester le formulaire une fois en ligne** : envoie-toi un message ; au premier envoi, Formspree demande de confirmer ton adresse
-- [ ] **CV** : ajouter l'adresse du portfolio dans le CV (demandé par la consigne), puis remplacer `assets/CV_Syntyche_Djuissi.pdf`
-- [ ] **Projets** (`js/projets-data.js`) : nombre de personnes (exigé par la consigne), rôle et dates
-- [ ] **Veille** : écrire les 3 notes avec tes mots (la consigne demande des textes originaux)
-- [ ] **GitHub** : profil soigné et README clairs sur les dépôts cités
-
-## Qualité mesurée (29/11/2026)
-- Lighthouse : 100 / 100 / 100 / 100 sur ordinateur et sur mobile
-- axe (accessibilité WCAG 2.1 AA) : 0 erreur, sur ordinateur, sur mobile et avec animations réduites
-
-## Mise en ligne gratuite (GitHub Pages)
-1. Crée un dépôt nommé `syntyche958.github.io` et pousse tout le dossier dedans.
-2. Le site est en ligne à `https://syntyche958.github.io`.
-3. Nom de domaine perso (facultatif) : *Settings → Pages → Custom domain*.
+- E-mail : syntychedjuissi@gmail.com
+- LinkedIn : https://www.linkedin.com/in/syntyche-djuissi/
+- GitHub : https://github.com/syntyche958
