@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Syntyche Djuissi — Développeuse full-stack | Portfolio</title>
+  <meta name="description" content="Portfolio de Syntyche Djuissi, étudiante en BUT Informatique à Belfort : applications web full-stack (Vue.js, Node.js, PostgreSQL). Recherche un stage du 18 janvier au 30 avril 2027.">
+  <meta name="keywords" content="Syntyche Djuissi, développeuse web, full-stack, Vue.js, Node.js, PHP, Laravel, PostgreSQL, Docker, stage développement, BUT Informatique, Belfort, portfolio">
+  <meta name="author" content="Syntyche Djuissi Deyinou">
+  <meta name="theme-color" content="#07111f">
+  <!-- Adresse du site en ligne (GitHub Pages). À changer si tu prends un autre nom de domaine. -->
+  <link rel="canonical" href="https://syntyche958.github.io/">
+  <meta property="og:url" content="https://syntyche958.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Syntyche Djuissi — Développeuse full-stack">
+  <meta property="og:description" content="Étudiante en BUT Informatique. Recherche un stage de 14 à 16 semaines à partir du 18 janvier 2027.">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Syntyche Djuissi Deyinou",
+    "jobTitle": "Développeuse full-stack (étudiante)",
+    "address": { "@type": "PostalAddress", "addressLocality": "Belfort", "addressCountry": "FR" },
+    "alumniOf": "IUT Nord Franche-Comté",
+    "url": "https://syntyche958.github.io/",
+    "sameAs": ["https://github.com/syntyche958", "https://www.linkedin.com/in/syntyche-djuissi/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div class="ambient-light" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <!-- Icônes (une seule fois, réutilisées avec <use href="#i-…">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 8-2 6-6 2 2-6z"/></symbol>
+      <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4m0 0h11l-2 4 2 4H5"/></symbol>
+      <symbol id="i-tools" viewBox="0 0 24 24"><path d="m14 7 3-3 3 3-3 3M4 20l9-9M15 13l6 6-2 2-6-6"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h14v14H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h14"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4m-7 8 2 2 4-4"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m10 9-3 3 3 3m4-6 3 3-3 3"/></symbol>
+      <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></symbol>
+      <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+      <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 8.5v7M18 11.5c0 3-4 3-9.5 5"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1.5a10.5 10.5 0 0 0-3.3 20.5c.5.1.7-.2.7-.5v-1.8c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1 .1 1.6 1.1 1.6 1.1 1 1.6 2.5 1.2 3.1.9.1-.7.4-1.2.7-1.4-2.3-.3-4.8-1.2-4.8-5.2 0-1.1.4-2.1 1.1-2.8-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 2.9 1.1a9.9 9.9 0 0 1 5.2 0c2-1.4 2.9-1.1 2.9-1.1.6 1.4.2 2.5.1 2.8.7.7 1.1 1.7 1.1 2.8 0 4-2.5 4.9-4.8 5.2.4.3.7 1 .7 1.9v2.9c0 .3.2.6.7.5A10.5 10.5 0 0 0 12 1.5z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></symbol>
+      <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-5-6-5m8 12h8"/></symbol>
+      <symbol id="i-braces" viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2 2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1m8-18h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2 2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-1"/></symbol>
+      <symbol id="i-diagram" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-5-5"/></symbol>
+      <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3z"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ MENU ============ -->
+  <header class="navbar" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#hero"><span class="brand-caret" aria-hidden="true">&lt;/&gt;</span> Syntyche Djuissi</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">
+        <span class="sr">Ouvrir le menu</span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+      <nav id="menu" class="nav-menu" aria-label="Menu principal">
+        <ul>
+          <li><a class="nav-link" href="#profil">Profil</a></li>
+          <li><a class="nav-link" href="#competences">Compétences</a></li>
+          <li><a class="nav-link" href="#projets">Projets</a></li>
+          <li><a class="nav-link" href="#veille">Veille</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ ACCUEIL ============ -->
+  <section id="hero" class="hero" aria-labelledby="t-hero">
+    <canvas id="code-canvas" aria-hidden="true"></canvas>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Portfolio informatique · Syntyche Djuissi</p>
+        <h1 id="t-hero">Bienvenue dans mon univers de développeuse.</h1>
+        <p class="hero-lead">Chaque section est une étape : comprendre, construire, tester, améliorer. Un parcours fun, mais pensé pour montrer mes vraies compétences.</p>
+        <p class="hero-status"><span class="dot" aria-hidden="true"></span><span>Je recherche un <strong>stage de 14 à 16 semaines</strong>, du <strong>18 janvier au 30 avril 2027</strong>.</span></p>
+        <div class="hero-actions">
+          <a href="#projets" class="btn btn-primary btn-lg"><svg class="ico"><use href="#i-folder"/></svg> Explorer mes projets</a>
+          <a href="assets/CV_Syntyche_Djuissi.pdf" class="btn btn-outline-light btn-lg" download><svg class="ico"><use href="#i-download"/></svg> Télécharger mon CV</a>
+        </div>
+        <ul class="hero-meta">
+          <li><svg class="ico"><use href="#i-cap"/></svg> BUT Informatique</li>
+          <li><svg class="ico"><use href="#i-terminal"/></svg> Full-stack junior</li>
+          <li><svg class="ico"><use href="#i-database"/></svg> SQL &amp; modélisation</li>
+        </ul>
+      </div>
+
+      <div class="dev-console" aria-hidden="true">
+        <div class="console-topbar"><span></span><span></span><span></span><strong>portfolio.syntyche</strong></div>
+        <div class="console-body">
+          <p><span class="prompt">synt@portfolio</span>:~$ build profile</p>
+          <pre><code id="typing-code">const developer = {</code></pre>
+          <div class="console-status">
+            <span><svg class="ico"><use href="#i-check"/></svg> analyse</span>
+            <span><svg class="ico"><use href="#i-check"/></svg> code</span>
+            <span><svg class="ico"><use href="#i-check"/></svg> tests</span>
+          </div>
+          <div class="orbit-wrap">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <span class="tech-chip chip-js">JS</span><span class="tech-chip chip-sql">SQL</span>
+            <span class="tech-chip chip-java">Java</span><span class="tech-chip chip-csharp">C#</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="world-path" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      <ul class="dev-strip">
+        <li><svg class="ico"><use href="#i-braces"/></svg> Code propre</li>
+        <li><svg class="ico"><use href="#i-diagram"/></svg> Données structurées</li>
+        <li><svg class="ico"><use href="#i-layout"/></svg> Interfaces utiles</li>
+        <li><svg class="ico"><use href="#i-search"/></svg> Besoin utilisateur</li>
+      </ul>
+    </div>
+  </section>
+
+  <main id="contenu">
+    <!-- ============ ZONE 01 : PROFIL ============ -->
+    <section id="profil" class="section world-zone zone-lab" data-zone="Zone 01 · Laboratoire" aria-labelledby="t-profil">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="chapter-badge"><svg class="ico"><use href="#i-compass"/></svg> Zone 01</span>
+          <p class="eyebrow">Profil</p>
+          <h2 id="t-profil">Avant de coder, je comprends le terrain</h2>
+        </div>
+        <div class="profile-grid">
+          <div class="content-block" data-reveal>
+            <p class="lead">Actuellement en troisième année de BUT Informatique à l’IUT Nord Franche-Comté (Belfort), je développe mes compétences autour du web, du génie logiciel, de la gestion de données et de la qualité du code.</p>
+            <p>J’aime transformer un besoin en application fonctionnelle : comprendre le contexte, structurer les données, construire l’interface, tester, corriger et améliorer jusqu’à obtenir un résultat clair pour l’utilisateur.</p>
+            <p>Mon stage autour d’une application de gestion et de suivi des absences m’a permis de travailler sur un projet professionnel concret, avec des enjeux de suivi, de fiabilité et d’organisation des informations.</p>
+            <p>En dehors du code : handball, gymnastique, dessin et bénévolat lors d’événements à Belfort. Je parle français (C2) et anglais (C1).</p>
+          </div>
+          <div class="highlight-list" data-reveal>
+            <div><p class="hl-title"><svg class="ico"><use href="#i-bulb"/></svg> Objectif</p><p>Continuer à progresser sur des projets web et applicatifs utiles, en équipe comme en autonomie.</p></div>
+            <div><p class="hl-title"><svg class="ico"><use href="#i-bolt"/></svg> Points forts</p><p>Rigueur, curiosité, persévérance, communication et envie d’apprendre.</p></div>
+            <div><p class="hl-title"><svg class="ico"><use href="#i-diagram"/></svg> Approche</p><p>Analyser, concevoir, développer, tester, documenter et améliorer.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ZONE 02 : EXPÉRIENCE ============ -->
+    <section id="experience" class="section world-zone zone-mission" data-zone="Zone 02 · Mission terrain" aria-labelledby="t-exp">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="chapter-badge"><svg class="ico"><use href="#i-flag"/></svg> Zone 02</span>
+          <p class="eyebrow">Expérience</p>
+          <h2 id="t-exp">Mission terrain : suivre les absences</h2>
+        </div>
+        <article class="experience-card" data-reveal>
+          <div class="experience-icon" aria-hidden="true"><svg class="ico"><use href="#i-calendar"/></svg></div>
+          <div class="experience-content">
+            <p class="tag">Stage · mai – juillet 2026 · 8 semaines · IUT Nord Franche-Comté</p>
+            <h3>Application de gestion et de suivi des absences</h3>
+            <p>Conception et développement d’une solution destinée à centraliser les absences, faciliter leur suivi et rendre les informations plus accessibles au personnel administratif : seuils d’absences, convocations et courriers.</p>
+            <div class="exp-steps">
+              <div><strong>Analyse</strong><span>Identification des besoins, des rôles et des informations à suivre.</span></div>
+              <div><strong>Développement</strong><span>Création des fonctionnalités de consultation, saisie et suivi.</span></div>
+              <div><strong>Qualité</strong><span>Tests d’intégration, corrections et prise en compte des retours.</span></div>
+            </div>
+            <ul class="tech-stack"><li>Vue.js</li><li>Pinia</li><li>Vuetify</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>JWT</li></ul>
+            <p class="exp-more"><a href="#projet-absences">Voir les captures de l’application ↓</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ZONE 03 : PARCOURS ============ -->
+    <section id="parcours" class="section world-zone zone-map" data-zone="Zone 03 · Carte du parcours" aria-labelledby="t-parcours">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="chapter-badge"><svg class="ico"><use href="#i-map"/></svg> Zone 03</span>
+          <p class="eyebrow">Parcours</p>
+          <h2 id="t-parcours">Ma carte de progression</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item" data-reveal><span>2026 – 2027</span><h3>3ᵉ année de BUT Informatique</h3><p>Approfondissement du développement, des projets applicatifs, des bases de données, du génie logiciel et du travail en contexte professionnel.</p></li>
+          <li class="timeline-item" data-reveal><span>Mai – juillet 2026</span><h3>Stage développeuse full-stack · IUT Nord Franche-Comté</h3><p>Application de gestion et de suivi des absences, de l’analyse des besoins aux tests d’intégration.</p></li>
+          <li class="timeline-item" data-reveal><span>2024 – 2026</span><h3>BUT Informatique · 1re et 2e année</h3><p>Programmation, web, modélisation, algorithmique, systèmes, bases de données et projets en équipe.</p></li>
+          <li class="timeline-item" data-reveal><span>2024</span><h3>Baccalauréat scientifique · Cameroun</h3><p>Spécialités mathématiques, informatique, physique-chimie et SVT : une base solide en raisonnement logique.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ ZONE 04 : COMPÉTENCES ============ -->
+    <section id="competences" class="section world-zone zone-workbench" data-zone="Zone 04 · Atelier technique" aria-labelledby="t-comp">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="chapter-badge"><svg class="ico"><use href="#i-tools"/></svg> Zone 04</span>
+          <p class="eyebrow">Compétences</p>
+          <h2 id="t-comp">Mon atelier de développement</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card" data-reveal>
+            <div class="skill-head"><span class="skill-ico" aria-hidden="true"><svg class="ico"><use href="#i-code"/></svg></span><h3>Langages</h3></div>
+            <p>Les bases solides pour passer d’un paradigme à l’autre.</p>
+            <ul class="skill-list"><li>C</li><li>C++</li><li>C#</li><li>Java</li><li>Python</li><li>JavaScript</li><li>PHP</li><li>HTML</li><li>CSS</li></ul>
+          </article>
+          <article class="skill-card" data-reveal>
+            <div class="skill-head"><span class="skill-ico" aria-hidden="true"><svg class="ico"><use href="#i-layout"/></svg></span><h3>Web &amp; frameworks</h3></div>
+            <p>Des interfaces utiles et les API qui les font fonctionner.</p>
+            <ul class="skill-list"><li>Vue.js</li><li>Pinia</li><li>Vuetify</li><li>Node.js</li><li>Express</li><li>Laravel</li><li>Flask</li><li>Bootstrap</li><li>JavaFX</li><li>Unity</li></ul>
+          </article>
+          <article class="skill-card" data-reveal>
+            <div class="skill-head"><span class="skill-ico" aria-hidden="true"><svg class="ico"><use href="#i-database"/></svg></span><h3>Données</h3></div>
+            <p>Modéliser avant de coder, pour des applications fiables.</p>
+            <ul class="skill-list"><li>PostgreSQL</li><li>MySQL</li><li>MariaDB</li><li>SQLite</li><li>MongoDB</li><li>Cassandra</li><li>Merise</li><li>UML</li></ul>
+          </article>
+          <article class="skill-card" data-reveal>
+            <div class="skill-head"><span class="skill-ico" aria-hidden="true"><svg class="ico"><use href="#i-git"/></svg></span><h3>Méthodes &amp; outils</h3></div>
+            <p>Versionner, tester et livrer comme en équipe.</p>
+            <ul class="skill-list"><li>Git</li><li>GitHub</li><li>GitLab</li><li>VS Code</li><li>IntelliJ</li><li>JUnit</li><li>Docker</li><li>API REST</li><li>JWT</li><li>Linux</li><li>VirtualBox</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ZONE 05 : PROJETS ============ -->
+    <section id="projets" class="section world-zone zone-projects" data-zone="Zone 05 · Galerie des réalisations" aria-labelledby="t-projets">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="chapter-badge"><svg class="ico"><use href="#i-star"/></svg> Zone 05</span>
+          <p class="eyebrow">Projets</p>
+          <h2 id="t-projets">Les réalisations à explorer</h2>
+          <p class="heading-lead">Faites défiler les captures de chaque projet avec les flèches, ou en glissant du doigt.</p>
+        </div>
+        <!-- Les cartes sont générées à partir de js/projets-data.js : c'est là qu'on ajoute projets, captures et vidéos -->
+        <div class="filters" id="pfilters" role="group" aria-label="Filtrer les projets par catégorie"></div>
+        <div class="pgrid" id="pgrid"></div>
+        <noscript><p>Activez JavaScript pour afficher mes projets, ou consultez <a href="assets/CV_Syntyche_Djuissi.pdf">mon CV</a>.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============ ZONE 06 : VEILLE ============ -->
+    <section id="veille" class="section world-zone zone-watch" data-zone="Zone 06 · Radar tech" aria-labelledby="t-veille">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <span class="chapter-badge"><svg class="ico"><use href="#i-book"/></svg> Zone 06</span>
+          <p class="eyebrow">Veille</p>
+          <h2 id="t-veille">Ce que je surveille</h2>
+          <p class="heading-lead">Je suis l’actualité tech sur Numerama et Tech2Tech, avec un intérêt particulier pour l’intelligence artificielle.</p>
+        </div>
+        <!-- ✍️ Écris ces notes avec tes mots (la consigne demande des textes originaux) -->
+        <div class="watch-grid">
+          <article class="watch-card" data-reveal>
+            <p class="tag">Novembre 2026 · IA</p>
+            <h3>Des assistants IA dans l’éditeur de code</h3>
+            <p>Ce qu’ils changent pour une étudiante : gagner du temps sur le répétitif, mais garder l’habitude de comprendre chaque ligne qu’on garde.</p>
+          </article>
+          <article class="watch-card" data-reveal>
+            <p class="tag">Octobre 2026 · Front-end</p>
+            <h3>Vue.js et le « Vapor Mode »</h3>
+            <p>Pourquoi le framework que j’utilise en stage cherche à se passer du DOM virtuel, et ce que ça promet pour la rapidité des interfaces.</p>
+          </article>
+          <article class="watch-card" data-reveal>
+            <p class="tag">Septembre 2026 · Accessibilité</p>
+            <h3>L’accessibilité, aussi une affaire de dev</h3>
+            <p>Navigation au clavier, contrastes, lecteurs d’écran : ce que j’ai appliqué sur ce site, et pourquoi ça devrait être un réflexe.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ZONE 07 : CONTACT ============ -->
+    <section id="contact" class="section contact-section" aria-labelledby="t-contact">
+      <div class="container">
+        <div class="contact-head" data-reveal>
+          <span class="chapter-badge"><svg class="ico"><use href="#i-send"/></svg> Zone 07</span>
+          <p class="eyebrow">Contact</p>
+          <h2 id="t-contact">Ouvrir une prochaine mission</h2>
+          <p>Un stage à proposer, une question sur un projet ? Choisissez le canal qui vous convient : je réponds rapidement.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-side">
+            <div class="availability" data-reveal>
+              <span class="pulse" aria-hidden="true"></span>
+              <div>
+                <p class="availability__title">Disponible pour un stage</p>
+                <p>14 à 16 semaines · <strong>18 janvier → 30 avril 2027</strong></p>
+                <p class="availability__loc"><svg class="ico"><use href="#i-pin"/></svg> Belfort · mobile partout en France</p>
+              </div>
+            </div>
+
+            <ul class="contact-tiles">
+              <li class="ctile tilt" data-reveal>
+                <span class="ctile__ico"><svg class="ico"><use href="#i-mail"/></svg></span>
+                <div class="ctile__txt"><span class="ctile__label">E-mail</span><a href="mailto:syntychedjuissi@gmail.com" class="ctile__value">syntychedjuissi@gmail.com</a></div>
+                <button type="button" class="copy" id="copy-mail" data-copy="syntychedjuissi@gmail.com"><span class="copy__txt">Copier</span><span class="sr"> l’adresse e-mail</span></button>
+              </li>
+              <li class="ctile tilt" data-reveal>
+                <span class="ctile__ico"><svg class="ico"><use href="#i-github"/></svg></span>
+                <div class="ctile__txt"><span class="ctile__label">GitHub</span><a href="https://github.com/syntyche958" target="_blank" rel="noopener" class="ctile__value">@syntyche958<span class="sr"> (nouvel onglet)</span></a></div>
+                <span class="ctile__arrow" aria-hidden="true">↗</span>
+              </li>
+              <li class="ctile tilt" data-reveal>
+                <span class="ctile__ico"><svg class="ico"><use href="#i-linkedin"/></svg></span>
+                <div class="ctile__txt"><span class="ctile__label">LinkedIn</span><a href="https://www.linkedin.com/in/syntyche-djuissi/" target="_blank" rel="noopener" class="ctile__value">Syntyche Djuissi<span class="sr"> (nouvel onglet)</span></a></div>
+                <span class="ctile__arrow" aria-hidden="true">↗</span>
+              </li>
+              <li class="ctile tilt" data-reveal>
+                <span class="ctile__ico"><svg class="ico"><use href="#i-download"/></svg></span>
+                <div class="ctile__txt"><span class="ctile__label">Curriculum vitæ</span><a href="assets/CV_Syntyche_Djuissi.pdf" download class="ctile__value">Télécharger le PDF</a></div>
+                <span class="ctile__arrow" aria-hidden="true">↓</span>
+              </li>
+            </ul>
+            <p class="toast" id="toast" role="status" aria-live="polite"></p>
+          </div>
+
+          <!-- Formulaire relié à Formspree : les messages arrivent dans la boîte mail du compte Formspree -->
+          <form class="contact-form" id="form" action="https://formspree.io/f/xrpqwzyk" method="POST" novalidate data-reveal>
+            <div class="console-topbar form-bar"><span></span><span></span><span></span><strong>nouveau-message.txt</strong></div>
+            <div class="form-body">
+              <fieldset class="subjects">
+                <legend>Sujet</legend>
+                <label><input type="radio" name="sujet" value="Proposition de stage" checked><span>Proposition de stage</span></label>
+                <label><input type="radio" name="sujet" value="Question sur un projet"><span>Question sur un projet</span></label>
+                <label><input type="radio" name="sujet" value="Autre"><span>Autre</span></label>
+              </fieldset>
+              <div class="field-row">
+                <div class="field">
+                  <input id="nom" name="nom" type="text" autocomplete="name" required placeholder=" ">
+                  <label for="nom">Nom <span aria-hidden="true">*</span></label>
+                  <p class="error" id="nom-err" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <input id="email" name="email" type="email" autocomplete="email" required placeholder=" ">
+                  <label for="email">Adresse e-mail <span aria-hidden="true">*</span></label>
+                  <p class="error" id="email-err" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="field">
+                <textarea id="message" name="message" rows="5" maxlength="1000" required placeholder=" " aria-describedby="message-count"></textarea>
+                <label for="message">Votre message <span aria-hidden="true">*</span></label>
+                <p class="field-foot"><span class="error" id="message-err" aria-live="polite"></span><span class="count" id="message-count">0 / 1000</span></p>
+              </div>
+              <p class="form-note">Vos données servent uniquement à vous répondre. Elles ne sont ni stockées ni partagées.</p>
+              <button class="btn btn-primary btn-send" type="submit">
+                <span class="btn-send__label">Envoyer le message</span>
+                <svg class="ico btn-send__ico" aria-hidden="true"><use href="#i-send"/></svg>
+              </button>
+              <p class="form-status" id="form-status" role="status"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Syntyche Djuissi. Tous droits réservés</p>
+      <a href="#hero">Haut de page ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/projets-data.js" defer></script>
+  <script src="js/projets.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/effets.js" defer></script>
+</body>
+</html>
